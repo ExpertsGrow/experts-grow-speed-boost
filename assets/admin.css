@@ -1,0 +1,255 @@
+.egsb-wrap .egsb-panel {
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	border-top: 0;
+	padding: 16px 20px 24px;
+	max-width: 1100px;
+}
+
+.egsb-psi-form {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	align-items: center;
+	margin: 12px 0;
+}
+
+.egsb-psi-form input[type="url"] {
+	min-width: 320px;
+}
+
+.egsb-status {
+	color: #50575e;
+}
+
+.egsb-status.egsb-error,
+.egsb-ok {
+	font-weight: 600;
+}
+
+.egsb-status.egsb-error {
+	color: #b32d2e;
+}
+
+.egsb-ok {
+	color: #1a7f37;
+	margin-left: 8px;
+}
+
+.egsb-result {
+	margin: 16px 0 24px;
+}
+
+.egsb-scores {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 24px;
+	margin: 12px 0 20px;
+}
+
+.egsb-score {
+	text-align: center;
+}
+
+.egsb-ring {
+	--egsb-c: #8c8f94;
+	--p: 0;
+	position: relative;
+	width: 84px;
+	height: 84px;
+	border-radius: 50%;
+	background: conic-gradient(var(--egsb-c) calc(var(--p) * 1%), #e5e5e5 0);
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	margin: 0 auto 6px;
+}
+
+.egsb-ring::before {
+	content: "";
+	position: absolute;
+	inset: 8px;
+	border-radius: 50%;
+	background: #fff;
+}
+
+.egsb-ring span {
+	position: relative;
+	font-size: 24px;
+	font-weight: 600;
+	color: var(--egsb-c);
+}
+
+.egsb-ring.egsb-good { --egsb-c: #0a7d33; }
+.egsb-ring.egsb-ok { --egsb-c: #b45f06; }
+.egsb-ring.egsb-bad { --egsb-c: #c5221f; }
+
+.egsb-score-label {
+	font-size: 13px;
+}
+
+.egsb-section h3 {
+	margin: 18px 0 8px;
+}
+
+.egsb-metrics {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+	gap: 10px;
+}
+
+.egsb-metric {
+	border: 1px solid #dcdcde;
+	border-left-width: 4px;
+	border-radius: 3px;
+	padding: 8px 10px;
+}
+
+.egsb-metric.egsb-good { border-left-color: #0a7d33; }
+.egsb-metric.egsb-ok { border-left-color: #b45f06; }
+.egsb-metric.egsb-bad { border-left-color: #c5221f; }
+.egsb-metric.egsb-na { border-left-color: #8c8f94; }
+
+.egsb-metric-label {
+	font-size: 12px;
+	color: #50575e;
+}
+
+.egsb-metric-value {
+	font-size: 18px;
+	font-weight: 600;
+}
+
+.egsb-list {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.egsb-list li {
+	display: flex;
+	justify-content: space-between;
+	gap: 16px;
+	padding: 6px 0;
+	border-bottom: 1px solid #f0f0f1;
+}
+
+.egsb-list em {
+	color: #50575e;
+	font-style: normal;
+	white-space: nowrap;
+}
+
+.egsb-pill {
+	display: inline-block;
+	min-width: 32px;
+	text-align: center;
+	border-radius: 10px;
+	padding: 1px 8px;
+	font-weight: 600;
+	color: #fff;
+	background: #8c8f94;
+}
+
+.egsb-pill.egsb-good { background: #0a7d33; }
+.egsb-pill.egsb-ok { background: #b45f06; }
+.egsb-pill.egsb-bad { background: #c5221f; }
+
+.egsb-health {
+	margin: 8px 0 0;
+	padding: 0;
+	list-style: none;
+}
+
+.egsb-health li {
+	padding: 6px 0;
+	border-bottom: 1px solid #f0f0f1;
+}
+
+.egsb-dot {
+	display: inline-block;
+	width: 10px;
+	height: 10px;
+	border-radius: 50%;
+	margin-right: 8px;
+	background: #8c8f94;
+}
+
+.egsb-h-good .egsb-dot { background: #0a7d33; }
+.egsb-h-warn .egsb-dot { background: #b45f06; }
+.egsb-h-bad .egsb-dot { background: #c5221f; }
+
+.egsb-cleanup td {
+	vertical-align: middle;
+}
+
+.egsb-about-hero {
+	background: #f6f7f7;
+	border: 1px solid #dcdcde;
+	border-radius: 4px;
+	padding: 8px 20px 14px;
+	margin-bottom: 8px;
+}
+
+.egsb-about-hero h2 {
+	font-size: 22px;
+	margin-bottom: 0;
+}
+
+.egsb-lead {
+	font-size: 15px;
+	font-weight: 600;
+	margin-top: 4px;
+}
+
+.egsb-about-links {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+}
+
+.egsb-services {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+	gap: 16px;
+}
+
+.egsb-service-group {
+	border: 1px solid #dcdcde;
+	border-radius: 4px;
+	padding: 4px 16px 12px;
+}
+
+.egsb-service-group h3 {
+	margin: 12px 0 8px;
+}
+
+.egsb-service-group ul {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.egsb-service-group li {
+	padding: 6px 0;
+	border-bottom: 1px solid #f0f0f1;
+}
+
+.egsb-service-group li:last-child {
+	border-bottom: 0;
+}
+
+.egsb-service-group li a {
+	font-weight: 600;
+	text-decoration: none;
+}
+
+.egsb-service-group li span {
+	display: block;
+	color: #50575e;
+	font-size: 13px;
+}
+
+.egsb-info th {
+	width: 140px;
+}
